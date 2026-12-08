@@ -1,3 +1,17 @@
 ---
-title: "Impressum"
+title: "[Impressum](https://www.hu-berlin.de/de/hu/impressum)"
 ---
+
+**Institut für Bibliotheks- und Informationswissenschaft, Humboldt-Universität zu Berlin**
+
+Dorotheenstr. 26
+
+10117 Berlin
+
+**Kontakt**
+
+Prof. Dr. Heinz Pampel
+
+E-Mail: heinz.pampel\@hu-berlin.de
+
+Telefon: (030) 2093 70977

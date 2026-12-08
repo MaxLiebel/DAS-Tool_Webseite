@@ -2,14 +2,14 @@
   {
     "objectID": "partners.html",
     "href": "partners.html",
-    "title": "DAS-Tool",
+    "title": "Projektpartner",
     "section": "",
-    "text": "Der Lehrstuhl Information Management am Institut für Bibliotheks- und Informationswissenschaft der Humboldt-Universität zu Berlin untersucht die Rolle digitaler Forschungs- und Informationsinfrastrukturen in der Wissenschaft im Rahmen der digitalen Transformation. Ein Schwerpunkt der Forschung liegt auf den Themen FDM und Veröffentlichungspraktiken für Forschungsdaten. Der Lehrstuhl ist in den Betrieb von re3data, dem globalen Verzeichnis von Forschungsdaten-Repositorien, involviert und analysiert auf Basis der re3data Daten die internationale Landschaft von Forschungsdaten-Infrastrukturen.\n\n\nProf. Dr. Heinz Pampel https://orcid.org/0000-0003-3334-2771\nDr. Laura Rothfritz https://orcid.org/0000-0001-7525-0635\n\n\n\n\nDie Fachhochschule Potsdam forscht und lehrt bereits seit Jahren im Themenfeld FDM. So hat sie im Februar 2024 eine aktualisierte Fassung der Forschungsdaten-Leitlinie der Fachhochschule Potsdam verabschiedet, bietet ihren Forschenden und forschungsstarken Studierenden einen FDM-Kontaktpunkt an, berät sie bei der Erstellung von Forschungsdatenmanagementplänen und führt seit Jahren Schulungen durch.\n\n\nProf. Dr. Heike Neuroth https://orcid.org/0000-0002-3637-3154"
+    "text": "Der Lehrstuhl Information Management am Institut für Bibliotheks- und Informationswissenschaft der Humboldt-Universität zu Berlin untersucht die Rolle digitaler Forschungs- und Informationsinfrastrukturen in der Wissenschaft im Rahmen der digitalen Transformation. Ein Schwerpunkt der Forschung liegt auf den Themen FDM und Veröffentlichungspraktiken für Forschungsdaten. Der Lehrstuhl ist in den Betrieb von re3data, dem globalen Verzeichnis von Forschungsdaten-Repositorien, involviert und analysiert auf Basis der re3data Daten die internationale Landschaft von Forschungsdaten-Infrastrukturen.\n\n\nProf. Dr. Heinz Pampel https://orcid.org/0000-0003-3334-2771\nDr. Laura Rothfritz https://orcid.org/0000-0001-7525-0635"
   },
   {
     "objectID": "partners.html#projektpartner",
     "href": "partners.html#projektpartner",
-    "title": "DAS-Tool",
+    "title": "Projektpartner",
     "section": "",
     "text": "Der Lehrstuhl Information Management am Institut für Bibliotheks- und Informationswissenschaft der Humboldt-Universität zu Berlin untersucht die Rolle digitaler Forschungs- und Informationsinfrastrukturen in der Wissenschaft im Rahmen der digitalen Transformation. Ein Schwerpunkt der Forschung liegt auf den Themen FDM und Veröffentlichungspraktiken für Forschungsdaten. Der Lehrstuhl ist in den Betrieb von re3data, dem globalen Verzeichnis von Forschungsdaten-Repositorien, involviert und analysiert auf Basis der re3data Daten die internationale Landschaft von Forschungsdaten-Infrastrukturen.\n\n\nProf. Dr. Heinz Pampel https://orcid.org/0000-0003-3334-2771\nDr. Laura Rothfritz https://orcid.org/0000-0001-7525-0635\n\n\n\n\nDie Fachhochschule Potsdam forscht und lehrt bereits seit Jahren im Themenfeld FDM. So hat sie im Februar 2024 eine aktualisierte Fassung der Forschungsdaten-Leitlinie der Fachhochschule Potsdam verabschiedet, bietet ihren Forschenden und forschungsstarken Studierenden einen FDM-Kontaktpunkt an, berät sie bei der Erstellung von Forschungsdatenmanagementplänen und führt seit Jahren Schulungen durch.\n\n\nProf. Dr. Heike Neuroth https://orcid.org/0000-0002-3637-3154"
   },
@@ -82,5 +82,96 @@
     "title": "DAS-Tool",
     "section": "Projektförderung",
     "text": "Projektförderung\nDas Projekt DAS-Tool ist unter der Projektnummer 578368944 durch die Deutsche Forschungsgemeinschaft gefördert."
+  },
+  {
+    "objectID": "arbeitspakete.html",
+    "href": "arbeitspakete.html",
+    "title": "Arbeitspakete",
+    "section": "",
+    "text": "AP1 Bestandsaufnahme\nTheoretische Grundlagen für die Erstellung des DAS-Tools und ein öffentlicher Report zum State of The Art von DAS bilden das Ziel von AP1. Zur Verwirklichung werden DAS-Policies aus relevanten Journals gesammelt, geordnet und qualitativ inhaltlich ausgewertet.\n\n\nAP2 Anforderungskatalog\nZiel des AP2 ist eine Konzeptstudie zur Rolle des DAS-Tools, in Bezug auf die Erstellung von DAS, im Zusammenspiel zwischen DMP-Tools, Journal Policies und Forschungsdaten-Repositorien. Anknüpfend folgt ein interner Anforderungskatalog und öffentliche Empfehlungen für die Weiterentwicklung und Nutzung von DAS im FDM.\n\n\nAP3 Prototyping und technische Implementierung\nUnter Berücksichtigung der formulierten Anforderungen wird in AP3 ein technischer Prototyp erstellt. Für die Integration mit DMP wird ein RDMO-Plugin entwickelt und die Community bei Workshops in die Entwicklung mit eingebunden.\n\n\nAP4 DAS im Kontext von Forschungsinformationen\nDie Erprobung des DAS-Tools für das Monitoring von Datenpublikationen in wissenschaftlichen Einrichtungen und Empfehlungen zu Monitoring und Integration von Forschungsdaten in Forschungsinformationssysteme sind Ziel des AP4.\n\n\nAP5 Öffentlichkeitsarbeit und Projektmanagement\nDer Netzwerkaufbau und Schulungen, sowie die Veröffentlichung von Schulungskonzepten/ -materialien, stehen im Fokus des AP5."
+  },
+  {
+    "objectID": "arbeitspakete.html#arbeitspakete",
+    "href": "arbeitspakete.html#arbeitspakete",
+    "title": "Arbeitspakete",
+    "section": "",
+    "text": "Theoretische Grundlagen für die Erstellung des DAS-Tools und ein öffentlicher Report zum State of The Art von DAS bilden das Ziel von AP1. Zur Verwirklichung werden DAS-Policies aus relevanten Journals gesammelt, geordnet und qualitativ inhaltlich ausgewertet.\n\n\n\nZiel des AP2 ist eine Konzeptstudie zur Rolle des DAS-Tools, in Bezug auf die Erstellung von DAS, im Zusammenspiel zwischen DMP-Tools, Journal Policies und Forschungsdaten-Repositorien. Anknüpfend folgt ein interner Anforderungskatalog und öffentliche Empfehlungen für die Weiterentwicklung und Nutzung von DAS im FDM.\n\n\n\nUnter Berücksichtigung der formulierten Anforderungen wird in AP3 ein technischer Prototyp erstellt. Für die Integration mit DMP wird ein RDMO-Plugin entwickelt und die Community bei Workshops in die Entwicklung mit eingebunden.\n\n\n\nDie Erprobung des DAS-Tools für das Monitoring von Datenpublikationen in wissenschaftlichen Einrichtungen und Empfehlungen zu Monitoring und Integration von Forschungsdaten in Forschungsinformationssysteme sind Ziel des AP4.\n\n\n\nDer Netzwerkaufbau und Schulungen, sowie die Veröffentlichung von Schulungskonzepten/ -materialien, stehen im Fokus des AP5."
+  },
+  {
+    "objectID": "Datenschutz.html",
+    "href": "Datenschutz.html",
+    "title": "Datenschutz",
+    "section": "",
+    "text": "Personenbezogenen Daten werden über die Website weder automatisch noch manuell direkt gesammelt, gespeichert und verarbeitet.\nDiese Website enthält jedoch Links oder Schaltflächen, die zu Diensten Dritter wie Mastodon oder E-Mail führen. Die Nutzung dieser Funktionen kann zu einer Datenerfassung führen. Wenn Sie auf diese Schaltflächen, Tools oder Inhalte zugreifen, werden möglicherweise automatisch bestimmte Browserinformationen an den Dienstanbieter gesendet. Bitte lesen Sie die Datenschutzerklärungen der Dienstanbieter für weitere Informationen.\nDiese Website wird auf GitHub Pages gehostet. GitHub kann bei der Interaktion mit seinen Diensten personenbezogene Daten erfassen. Weitere Informationen finden Sie in der GitHub-Datenschutzerklärung.\nWeitere Informationen finden Sie auch in der Datenschutzerklärung zu den Webseiten der Humboldt-Universität zu Berlin."
+  },
+  {
+    "objectID": "docs/datenschutz.html",
+    "href": "docs/datenschutz.html",
+    "title": "Datenschutz",
+    "section": "",
+    "text": "Personenbezogenen Daten werden über die Website weder automatisch noch manuell direkt gesammelt, gespeichert und verarbeitet.\nDiese Website enthält jedoch Links oder Schaltflächen, die zu Diensten Dritter wie Mastodon oder E-Mail führen. Die Nutzung dieser Funktionen kann zu einer Datenerfassung führen. Wenn Sie auf diese Schaltflächen, Tools oder Inhalte zugreifen, werden möglicherweise automatisch bestimmte Browserinformationen an den Dienstanbieter gesendet. Bitte lesen Sie die Datenschutzerklärungen der Dienstanbieter für weitere Informationen.\nDiese Website wird auf GitHub Pages gehostet. GitHub kann bei der Interaktion mit seinen Diensten personenbezogene Daten erfassen. Weitere Informationen finden Sie in der GitHub-Datenschutzerklärung.\nWeitere Informationen finden Sie auch in der Datenschutzerklärung zu den Webseiten der Humboldt-Universität zu Berlin."
+  },
+  {
+    "objectID": "impressum.html",
+    "href": "impressum.html",
+    "title": "Impressum",
+    "section": "",
+    "text": "Institut für Bibliotheks- und Informationswissenschaft, Humboldt-Universität zu Berlin\nDorotheenstr. 26\n10117 Berlin\nKontakt\nProf. Dr. Heinz Pampel\nE-Mail: heinz.pampel@hu-berlin.de\nTelefon: (030) 2093 70977"
+  },
+  {
+    "objectID": "events.html",
+    "href": "events.html",
+    "title": "Kommende Veranstaltungen",
+    "section": "",
+    "text": "RDA Deutschland Tagung 2027, 10.-11.02.2027, Göttingen"
+  },
+  {
+    "objectID": "events.html#kommende-veranstaltungen",
+    "href": "events.html#kommende-veranstaltungen",
+    "title": "Kommende Veranstaltungen",
+    "section": "",
+    "text": "RDA Deutschland Tagung 2027, 10.-11.02.2027, Göttingen"
+  },
+  {
+    "objectID": "ressourcen.html",
+    "href": "ressourcen.html",
+    "title": "Ressourcen",
+    "section": "",
+    "text": "Zur Website des Research Data Management Organiser: RDMO"
+  },
+  {
+    "objectID": "ressourcen.html#rdmo",
+    "href": "ressourcen.html#rdmo",
+    "title": "Ressourcen",
+    "section": "",
+    "text": "Zur Website des Research Data Management Organiser: RDMO"
+  },
+  {
+    "objectID": "ressourcen.html#tool",
+    "href": "ressourcen.html#tool",
+    "title": "Ressourcen",
+    "section": "Tool",
+    "text": "Tool"
+  },
+  {
+    "objectID": "publications.html#vorarbeiten-der-projektpartner",
+    "href": "publications.html#vorarbeiten-der-projektpartner",
+    "title": "Publikationen",
+    "section": "Vorarbeiten der Projektpartner",
+    "text": "Vorarbeiten der Projektpartner"
+  },
+  {
+    "objectID": "partners.html#humboldt-universität-zu-berlin-institut-für-bibliotheks--und-informationswissenschaft",
+    "href": "partners.html#humboldt-universität-zu-berlin-institut-für-bibliotheks--und-informationswissenschaft",
+    "title": "Projektpartner",
+    "section": "",
+    "text": "Der Lehrstuhl Information Management am Institut für Bibliotheks- und Informationswissenschaft der Humboldt-Universität zu Berlin untersucht die Rolle digitaler Forschungs- und Informationsinfrastrukturen in der Wissenschaft im Rahmen der digitalen Transformation. Ein Schwerpunkt der Forschung liegt auf den Themen FDM und Veröffentlichungspraktiken für Forschungsdaten. Der Lehrstuhl ist in den Betrieb von re3data, dem globalen Verzeichnis von Forschungsdaten-Repositorien, involviert und analysiert auf Basis der re3data Daten die internationale Landschaft von Forschungsdaten-Infrastrukturen.\n\n\nProf. Dr. Heinz Pampel https://orcid.org/0000-0003-3334-2771\nDr. Laura Rothfritz https://orcid.org/0000-0001-7525-0635"
+  },
+  {
+    "objectID": "partners.html#fachhochschule-potsdam-fachbereich-informationswissenschaften",
+    "href": "partners.html#fachhochschule-potsdam-fachbereich-informationswissenschaften",
+    "title": "Projektpartner",
+    "section": "Fachhochschule Potsdam, Fachbereich Informationswissenschaften",
+    "text": "Fachhochschule Potsdam, Fachbereich Informationswissenschaften\nDie Fachhochschule Potsdam forscht und lehrt bereits seit Jahren im Themenfeld FDM. So hat sie im Februar 2024 eine aktualisierte Fassung der Forschungsdaten-Leitlinie der Fachhochschule Potsdam verabschiedet, bietet ihren Forschenden und forschungsstarken Studierenden einen FDM-Kontaktpunkt an, berät sie bei der Erstellung von Forschungsdatenmanagementplänen und führt seit Jahren Schulungen durch.\n\nTeam\nProf. Dr. Heike Neuroth https://orcid.org/0000-0002-3637-3154"
   }
 ]

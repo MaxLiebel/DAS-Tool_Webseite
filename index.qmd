@@ -35,6 +35,6 @@ Pampel. H., Neuroth, H. & Rothfritz, L. (2026). DAS-Tool – Data Availability S
 
 ### Projektförderung
 
-Das Projekt DAS-Tool ist unter der Projektnummer [578368944](https://gepris.dfg.de/gepris/projekt/528466070) durch die Deutsche Forschungsgemeinschaft gefördert.
+Das Projekt DAS-Tool ist unter der Projektnummer [578368944](https://gepris.dfg.de/project/578368944/) durch die Deutsche Forschungsgemeinschaft gefördert.
 
 ![](images/dfg-logo-de.jpg)

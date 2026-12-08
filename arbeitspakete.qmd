@@ -1,3 +1,23 @@
 ---
 title: "Arbeitspakete"
 ---
+
+### AP1 Bestandsaufnahme
+
+Theoretische Grundlagen für die Erstellung des DAS-Tools und ein öffentlicher Report zum State of The Art von DAS bilden das Ziel von AP1. Zur Verwirklichung werden DAS-Policies aus relevanten Journals gesammelt, geordnet und qualitativ inhaltlich ausgewertet. 
+
+### AP2 Anforderungskatalog 
+
+Ziel des AP2 ist eine Konzeptstudie zur Rolle des DAS-Tools, in Bezug auf die Erstellung von DAS, im Zusammenspiel zwischen DMP-Tools, Journal Policies und Forschungsdaten-Repositorien. Anknüpfend folgt ein interner Anforderungskatalog und öffentliche Empfehlungen für die Weiterentwicklung und Nutzung von DAS im FDM. 
+
+### AP3 Prototyping und technische Implementierung 
+
+Unter Berücksichtigung der formulierten Anforderungen wird in AP3 ein technischer Prototyp erstellt. Für die Integration mit DMP wird ein RDMO-Plugin entwickelt und die Community bei Workshops in die Entwicklung mit eingebunden. 
+
+### AP4 DAS im Kontext von Forschungsinformationen 
+
+Die Erprobung des DAS-Tools für das Monitoring von Datenpublikationen in wissenschaftlichen Einrichtungen und Empfehlungen zu Monitoring und Integration von Forschungsdaten in Forschungsinformationssysteme sind Ziel des AP4. 
+
+### AP5 Öffentlichkeitsarbeit und Projektmanagement 
+
+Der Netzwerkaufbau und Schulungen, sowie die Veröffentlichung von Schulungskonzepten/ -materialien, stehen im Fokus des AP5.  
