@@ -123,7 +123,7 @@
     "href": "events.html",
     "title": "Kommende Veranstaltungen",
     "section": "",
-    "text": "RDA Deutschland Tagung 2027, 10.-11.02.2027, Göttingen"
+    "text": "RDA Deutschland 2027"
   },
   {
     "objectID": "events.html#kommende-veranstaltungen",
@@ -158,7 +158,7 @@
     "href": "publications.html#vorarbeiten-der-projektpartner",
     "title": "Publikationen",
     "section": "Vorarbeiten der Projektpartner",
-    "text": "Vorarbeiten der Projektpartner"
+    "text": "Vorarbeiten der Projektpartner\n\n\nPampel, H., Weisweiler, N. L., Strecker, D., Witt, M., Vierkant, P., Elger, K., Bertelmann, R., Buys, M., Ferguson, L. M., Kindling, M., Kotarski, R., & Petras, V. (2023). re3data – Indexing the Global Research Data Repository Landscape Since 2012. Scientific Data, 10(1), 571. https://doi.org/10.1038/s41597-023-02462-y\n\n\nPampel, H., & Elger, K. (2021). 5.6 Publikation und Zitierung von digitalen Forschungsdaten. In M. Putnings, H. Neuroth, & J. Neumann (Eds.), Praxishandbuch forschungsdatenmanagement (pp. 521–536). De Gruyter Saur. https://doi.org/doi:10.1515/9783110657807-028\n\n\nNeuroth, H., Engelhardt, C., Klar, J., Ludwig, J., & Enke, H. (2018). Aktives Forschungsdatenmanagement. ABI Technik, 38(1), 55–64. https://doi.org/doi:10.1515/abitech-2018-0008"
   },
   {
     "objectID": "partners.html#humboldt-universität-zu-berlin-institut-für-bibliotheks--und-informationswissenschaft",
@@ -173,5 +173,19 @@
     "title": "Projektpartner",
     "section": "Fachhochschule Potsdam, Fachbereich Informationswissenschaften",
     "text": "Fachhochschule Potsdam, Fachbereich Informationswissenschaften\nDie Fachhochschule Potsdam forscht und lehrt bereits seit Jahren im Themenfeld FDM. So hat sie im Februar 2024 eine aktualisierte Fassung der Forschungsdaten-Leitlinie der Fachhochschule Potsdam verabschiedet, bietet ihren Forschenden und forschungsstarken Studierenden einen FDM-Kontaktpunkt an, berät sie bei der Erstellung von Forschungsdatenmanagementplänen und führt seit Jahren Schulungen durch.\n\nTeam\nProf. Dr. Heike Neuroth https://orcid.org/0000-0002-3637-3154"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publikationen",
+    "section": "",
+    "text": "Pampel, H., Neuroth, H., & Rothfritz, L. (2026). DAS-Tool - Data Availability Statements im Zusammenspiel mit Forschungsdaten-Repositorien und Forschungsinformation. https://doi.org/10.5281/zenodo.23313849"
+  },
+  {
+    "objectID": "publications.html#publikationen-aus-dem-projekt",
+    "href": "publications.html#publikationen-aus-dem-projekt",
+    "title": "Publikationen",
+    "section": "",
+    "text": "Pampel, H., Neuroth, H., & Rothfritz, L. (2026). DAS-Tool - Data Availability Statements im Zusammenspiel mit Forschungsdaten-Repositorien und Forschungsinformation. https://doi.org/10.5281/zenodo.23313849"
   }
 ]

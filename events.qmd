@@ -1,5 +1,4 @@
 ---
 title: "Kommende Veranstaltungen"
 ---
-
-RDA Deutschland Tagung 2027, 10.-11.02.2027, Göttingen 
+#### [RDA Deutschland 2027](events/RDADE2027.qmd)

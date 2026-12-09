@@ -1,6 +1,25 @@
---- 
-title: Publikationen 
---- 
-## Publikationen aus dem Projekt 
+---
+title: "Publikationen"
+filters:
+  - multibib
+validate-yaml: false
+bibliography:
+  main: publikationen.bib
+  vorarbeiten: vorarbeiten.bib
+#vorher multibib installieren
+citeproc: false
+reference-section-title: ""
+nocite: |
+  @*
+csl: apa.csl
+---
+
+## Publikationen aus dem Projekt
+
+::: {#refs-main}
+:::
 
 ## Vorarbeiten der Projektpartner
+
+::: {#refs-vorarbeiten}
+:::
